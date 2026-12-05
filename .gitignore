@@ -1,0 +1,25 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# MRI datasets
+data/
+
+# MedSAM pretrained model weights
+# ignoring any files ending with .pth or .pt 
+checkpoints/
+*.pth  
+*.pt
+
+# Generated outputs
+outputs/
+
+# Environment variables
+.env
